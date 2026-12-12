@@ -1,0 +1,16 @@
+name: eaps507-final-project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - xarray
+  - matplotlib
+  - scipy
+  - netcdf4
+  - cartopy
+  - pytest
+  - cdsapi
+  - ipykernel
+  - jupyterlab
