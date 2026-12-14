@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ERA5 raw data files
+data/raw/*.grib
+data/raw/*.idx
