@@ -12,5 +12,7 @@ dependencies:
   - cartopy
   - pytest
   - cdsapi
+  - cfgrib
+  - eccodes
   - ipykernel
   - jupyterlab
